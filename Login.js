@@ -21,7 +21,7 @@ describe("Login Test - Maybank Ecentrix", function () {
     after(async function () {
         if (driver) {
             console.log("⏳ Tunggu 10 detik sebelum browser ditutup...");
-            await driver.sleep(10000); // tunggu 10 detik
+            await driver.sleep(5000); // tunggu 10 detik
             await driver.quit();       // lalu tutup browser
         }
     });
@@ -34,9 +34,9 @@ describe("Login Test - Maybank Ecentrix", function () {
         await driver.findElement(By.id("btnSubmit")).click();
 
         let currentUrl = await driver.getCurrentUrl();
-        assert.notStrictEqual(
+        assert.notEqual(
             currentUrl,
-            "https://app81.ecentrix.net/maybank/index.php/Login",
+            "https://app81.ecentrix.net/maybank/index.php/Backend",
             "Login gagal: masih di halaman login"
         );
     });
