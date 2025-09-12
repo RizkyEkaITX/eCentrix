@@ -1,0 +1,18 @@
+{
+  "dependencies": {
+    "mocha": "^11.7.2",
+    "mochawesome": "^7.1.3",
+    "selenium-webdriver": "^4.35.0"
+  },
+  "name": "ecentrix",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "devDependencies": {},
+  "scripts": {
+    "test": "mocha"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
